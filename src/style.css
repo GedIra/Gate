@@ -25,6 +25,13 @@
   .bg-buru-back{
     background-image: url(/images/blue-pattern-bg.png);
   }
+
+  .bg-portrait{
+    background-image: url(/images/padl-lab-technician_1.jpeg);
+  }
+  .bg-landscape{
+    background-image: url(/images/padl-lab-technician_landscape.jpeg);
+  }
   .bg-kara{
     background-color: #008AF8;
   }
