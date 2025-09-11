@@ -19,8 +19,8 @@
     margin: 0;
     box-sizing: border-box;
   }
-  .banner{
-    background-image: url(/images/banner-bg.jpg);
+  .bg-sec1{
+    background-image: url(/images/penn-dental-cedar-2.jpeg);
   }
   .footer-bg{
     background-image: url(/images/footer-bg.jpg);
